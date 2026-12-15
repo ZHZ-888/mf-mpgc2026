@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<configuration>
+    <input>
+        <net-file value="net_multi_lane_merge_aligned.net.xml"/>
+        <additional-files value="replay_types.add.xml,detector.add.xml"/>
+    </input>
+
+    <time>
+        <step-length value="0.1"/>
+    </time>
+
+    <gui_only>
+        <gui-settings-file value="vS1.view.xml"/>
+    </gui_only>
+</configuration>
